@@ -50,16 +50,3 @@ Three roles are available:
 - EMPLOYEE
 
 Each role has access only to the features allowed for that role.
-
-## Asset Workflow
-
-Employee requests an available asset.
-
-```text
-REQUESTED
-    ↓
-APPROVED
-    ↓
-ACTIVE
-    ↓
-RETURNED
